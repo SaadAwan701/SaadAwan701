@@ -2,7 +2,7 @@
 
 ### Hi, I’m Saad 👋
 
-In one of my first C++ games, I had to figure out where a letter landed on a grid. In OpenCV, I had to figure out whether a moving object was the same one I’d seen a frame earlier. Now I’m exploring how neural networks make sense of a whole stack of medical images.
+In my C++ game Word Shooter, I had to figure out where a letter landed on a grid. In OpenCV, I had to figure out whether a moving object was the same one I’d seen a frame earlier. Now I’m exploring how neural networks make sense of a whole stack of medical images.
 
 I like building things from the ground up, whether that means writing my own search structures or training a model from scratch and publishing the predictions so someone else can check my results.
 
@@ -12,7 +12,7 @@ I like building things from the ground up, whether that means writing my own sea
 
 Can a model learn when to look at a single slice and when to use the full 3D volume? I reproduced ResNet-18 benchmarks across **18 datasets**, then tested different ways to mix 2D and 3D convolutions.
 
-One result surprised me. Across six 3D datasets, the dynamic mix had the best average accuracy, while plain 3D convolutions had the best ROC AUC. Which model I’d pick depends on what I want to measure.
+Across six 3D datasets, the dynamic mix had the best average accuracy, while plain 3D convolutions had the best ROC AUC. Which model I’d pick depends on what I want to measure.
 
 [Read the paper](https://github.com/SaadAwan701/medmnist-resnet18-reproduction/blob/HEAD/results/axmix/axmix-paper.pdf) · [Compare the models](https://github.com/SaadAwan701/medmnist-resnet18-reproduction/blob/HEAD/results/axmix/macro.csv)
 
